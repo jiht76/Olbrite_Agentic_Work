@@ -1,0 +1,36 @@
+# Node modules (if any JS tooling is used)
+node_modules/
+
+# Environment files
+.env
+
+# macOS system files
+.DS_Store
+
+# VSCode settings
+.vscode/
+
+# Log files
+*.log
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# Python cache (if any Python scripts are added)
+__pycache__/
+*.pyc
+
+# Backup files
+*~
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Build output (if any)
+dist/
+build/
+out/
